@@ -1,0 +1,8 @@
+C:\Users\mihae\source\repos\pz1\bin\Debug\pz1.exe.config
+C:\Users\mihae\source\repos\pz1\bin\Debug\pz1.exe
+C:\Users\mihae\source\repos\pz1\bin\Debug\pz1.pdb
+C:\Users\mihae\source\repos\pz1\obj\Debug\pz1.csproj.AssemblyReference.cache
+C:\Users\mihae\source\repos\pz1\obj\Debug\pz1.csproj.CoreCompileInputs.cache
+C:\Users\mihae\source\repos\pz1\obj\Debug\pz1.exe
+C:\Users\mihae\source\repos\pz1\obj\Debug\pz1.pdb
+C:\Users\mihae\source\repos\pz1\obj\Debug\pz1.exe.config
